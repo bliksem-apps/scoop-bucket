@@ -1,5 +1,5 @@
 {
-    "version": "1.2.3",
+    "version": "1.2.4",
     "description": "A free download manager for Windows that works with Chrome: many connections, resumes anything, small native app.",
     "homepage": "https://tugboat.bliksem.dev",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bliksem-apps/tugboat/releases/download/v1.2.3/tugboat-1.2.3-portable.zip",
-            "hash": "5effa7dc5e3f1d557fac33e1514dbcac45f563f6167cd9968e0830d22c36967e"
+            "url": "https://github.com/bliksem-apps/tugboat/releases/download/v1.2.4/tugboat-1.2.4-portable.zip",
+            "hash": "e7cacd69141b294730a01a9c26fa578ec8319bc19b99249ac4c9e30ab80f95d1"
         }
     },
     "extract_dir": "Tugboat",
