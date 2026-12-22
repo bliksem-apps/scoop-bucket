@@ -1,0 +1,39 @@
+{
+    "version": "1.2.3",
+    "description": "A free download manager for Windows that works with Chrome: many connections, resumes anything, small native app.",
+    "homepage": "https://tugboat.bliksem.dev",
+    "license": "MIT",
+    "notes": [
+        "To connect Chrome: start Tugboat and click Connect Chrome. It walks you through adding the extension",
+        "(Load unpacked, folder: $dir\\extension)."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bliksem-apps/tugboat/releases/download/v1.2.3/tugboat-1.2.3-portable.zip",
+            "hash": "5effa7dc5e3f1d557fac33e1514dbcac45f563f6167cd9968e0830d22c36967e"
+        }
+    },
+    "extract_dir": "Tugboat",
+    "post_install": "& \"$dir\\tugboat.exe\" --install | Out-Null",
+    "pre_uninstall": "if ($cmd -eq 'uninstall') { & \"$dir\\tugboat.exe\" --uninstall | Out-Null }",
+    "shortcuts": [
+        [
+            "tugboat.exe",
+            "Tugboat"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/bliksem-apps/tugboat"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/bliksem-apps/tugboat/releases/download/v$version/tugboat-$version-portable.zip",
+                "hash": {
+                    "url": "https://github.com/bliksem-apps/tugboat/releases/tag/v$version",
+                    "regex": "$sha256\\s+tugboat-$version-portable\\.zip"
+                }
+            }
+        }
+    }
+}
